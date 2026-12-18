@@ -1,27 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Courses &amp; Timetable — CSE Dept</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Courses &amp; Timetable — CSE Dept</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header><div class="wrap"><div><h1><a href="index.html">Dept. of Computer Science &amp; Engineering</a></h1><small>Crestview College of Engineering &amp; Sciences</small></div><nav><a href="index.html">Home</a><a href="about.html">History</a><a href="vision.html">Vision</a><a href="faculty.html">Faculty</a><a href="courses.html" class="active">Courses</a><a href="facilities.html">Facilities</a><a href="labs.html">Labs</a><a href="events.html">Events</a><a href="contact.html">Contact</a></nav></div></header>
-<main class="wrap">
-<p><a href="index.html">&larr; Back to Home</a></p>
-<h2>Programmes &amp; Subjects</h2>
-<p><button onclick="filterItems('prog','data-level','All')">All</button><button onclick="filterItems('prog','data-level','B.Tech')">B.Tech</button><button onclick="filterItems('prog','data-level','M.Tech')">M.Tech</button><button onclick="filterItems('prog','data-level','Ph.D.')">Ph.D.</button></p>
-<div class="table-wrap prog" data-level="B.Tech"><table>
-<tr><th>Code</th><th>B.Tech CSE Subject (4 Yrs, 120 Seats)</th><th>Sem</th><th>Credits</th></tr>
-<tr><td>CS101</td><td>Programming (C / Python)</td><td>I</td><td>4</td></tr><tr><td>CS201</td><td>Data Structures &amp; Algorithms</td><td>III</td><td>4</td></tr>
-<tr><td>CS301</td><td>Database Management Systems</td><td>V</td><td>4</td></tr><tr><td>CS303</td><td>Operating Systems &amp; Networks</td><td>V–VI</td><td>4</td></tr>
-<tr><td>CS402</td><td>Web Tech &amp; Software Engg.</td><td>VI</td><td>4</td></tr><tr><td>CS411</td><td>AI, ML &amp; Cybersecurity</td><td>VII</td><td>3</td></tr>
-</table></div>
-<div class="table-wrap prog" data-level="M.Tech"><table><tr><th>Code</th><th>M.Tech CSE Subject (2 Yrs, 30 Seats)</th><th>Sem</th><th>Credits</th></tr><tr><td>CS501</td><td>Advanced Algorithms &amp; Cloud Systems</td><td>I</td><td>4</td></tr><tr><td>CS512</td><td>Deep Learning, NLP &amp; Cryptography</td><td>II</td><td>4</td></tr></table></div>
-<div class="table-wrap prog" data-level="Ph.D."><table><tr><th>Code</th><th>Ph.D. Coursework</th><th>Year</th><th>Credits</th></tr><tr><td>PHD601</td><td>Research Methodology &amp; Computing Seminar</td><td>1</td><td>8</td></tr></table></div>
-<h2>Weekly Timetable — B.Tech CSE (Sem V)</h2>
-<div class="table-wrap"><table>
-<tr><th>Day</th><th>9:00–10:00</th><th>10:00–11:00</th><th>Break</th><th>11:30–12:30</th><th>2:30–4:30</th></tr>
-<tr><td><b>Mon</b></td><td>DBMS</td><td>OS</td><td rowspan="5" class="break">11:00<br>–<br>11:30</td><td>Software Engg.</td><td>DBMS Lab (C-108)</td></tr>
-<tr><td><b>Tue</b></td><td>OS</td><td>Networks</td><td>DBMS</td><td>OS Lab (C-101)</td></tr>
-<tr><td><b>Wed</b></td><td>Software Engg.</td><td>DBMS</td><td>Networks</td><td>Web Lab (C-110)</td></tr>
-<tr><td><b>Thu</b></td><td>Networks</td><td>Software Engg.</td><td>OS</td><td>Club / Mentoring</td></tr>
-<tr><td><b>Fri</b></td><td>Elective I</td><td>DBMS</td><td>Networks</td><td>Project Lab (C-104)</td></tr>
-</table></div></main>
-<footer><p><strong>Dept. of Computer Science &amp; Engineering</strong> — Crestview College of Engineering &amp; Sciences | Block C, Room 202 | +91 20 2645 1200 | cse.office@crestview.edu</p><p><a href="index.html">Home</a> | <a href="about.html">History</a> | <a href="vision.html">Vision</a> | <a href="faculty.html">Faculty</a> | <a href="courses.html">Courses</a> | <a href="facilities.html">Facilities</a> | <a href="labs.html">Labs</a> | <a href="events.html">Events</a> | <a href="contact.html">Contact</a></p></footer><script src="script.js"></script></body></html>
+  <header>
+    <div class="wrap">
+      <div>
+        <h1><a href="index.html">Dept. of Computer Science &amp; Engineering</a></h1>
+        <small>College of Engineering &amp; Sciences</small>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">History</a>
+        <a href="vision.html">Vision</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="labs.html">Labs</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p><a href="index.html">&larr; Back to Home</a></p>
+    <h2>Programmes &amp; Subjects</h2>
+    <p>
+      <button onclick="filterItems('prog','data-level','All')">All</button>
+      <button onclick="filterItems('prog','data-level','B.Tech')">B.Tech</button>
+      <button onclick="filterItems('prog','data-level','M.Tech')">M.Tech</button>
+      <button onclick="filterItems('prog','data-level','Ph.D.')">Ph.D.</button>
+    </p>
+
+    <div class="table-wrap prog" data-level="B.Tech">
+      <table>
+        <tr>
+          <th>Code</th>
+          <th>B.Tech CSE Subject (4 Yrs, 120 Seats)</th>
+          <th>Sem</th>
+          <th>Credits</th>
+        </tr>
+        <tr>
+          <td>CS101</td>
+          <td>Programming (C / Python)</td>
+          <td>I</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS201</td>
+          <td>Data Structures &amp; Algorithms</td>
+          <td>III</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS301</td>
+          <td>Database Management Systems</td>
+          <td>V</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS303</td>
+          <td>Operating Systems &amp; Networks</td>
+          <td>V–VI</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS402</td>
+          <td>Web Tech &amp; Software Engg.</td>
+          <td>VI</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS411</td>
+          <td>AI, ML &amp; Cybersecurity</td>
+          <td>VII</td>
+          <td>3</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="table-wrap prog" data-level="M.Tech">
+      <table>
+        <tr>
+          <th>Code</th>
+          <th>M.Tech CSE Subject (2 Yrs, 30 Seats)</th>
+          <th>Sem</th>
+          <th>Credits</th>
+        </tr>
+        <tr>
+          <td>CS501</td>
+          <td>Advanced Algorithms &amp; Cloud Systems</td>
+          <td>I</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <td>CS512</td>
+          <td>Deep Learning, NLP &amp; Cryptography</td>
+          <td>II</td>
+          <td>4</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="table-wrap prog" data-level="Ph.D.">
+      <table>
+        <tr>
+          <th>Code</th>
+          <th>Ph.D. Coursework</th>
+          <th>Year</th>
+          <th>Credits</th>
+        </tr>
+        <tr>
+          <td>PHD601</td>
+          <td>Research Methodology &amp; Computing Seminar</td>
+          <td>1</td>
+          <td>8</td>
+        </tr>
+      </table>
+    </div>
+
+    <h2>Weekly Timetable — B.Tech CSE (Sem V)</h2>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>9:00–10:00</th>
+          <th>10:00–11:00</th>
+          <th>Break</th>
+          <th>11:30–12:30</th>
+          <th>2:30–4:30</th>
+        </tr>
+        <tr>
+          <td><b>Mon</b></td>
+          <td>DBMS</td>
+          <td>OS</td>
+          <td rowspan="5" class="break">11:00<br>–<br>11:30</td>
+          <td>Software Engg.</td>
+          <td>DBMS Lab (C-108)</td>
+        </tr>
+        <tr>
+          <td><b>Tue</b></td>
+          <td>OS</td>
+          <td>Networks</td>
+          <td>DBMS</td>
+          <td>OS Lab (C-101)</td>
+        </tr>
+        <tr>
+          <td><b>Wed</b></td>
+          <td>Software Engg.</td>
+          <td>DBMS</td>
+          <td>Networks</td>
+          <td>Web Lab (C-110)</td>
+        </tr>
+        <tr>
+          <td><b>Thu</b></td>
+          <td>Networks</td>
+          <td>Software Engg.</td>
+          <td>OS</td>
+          <td>Club / Mentoring</td>
+        </tr>
+        <tr>
+          <td><b>Fri</b></td>
+          <td>Elective I</td>
+          <td>DBMS</td>
+          <td>Networks</td>
+          <td>Project Lab (C-104)</td>
+        </tr>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Dept. of Computer Science &amp; Engineering</strong> — College of Engineering &amp; Sciences | Block C, Room 202 | +91 20 2645 1200 | cse.office@crestview.edu</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="about.html">History</a> |
+      <a href="vision.html">Vision</a> |
+      <a href="faculty.html">Faculty</a> |
+      <a href="courses.html">Courses</a> |
+      <a href="facilities.html">Facilities</a> |
+      <a href="labs.html">Labs</a> |
+      <a href="events.html">Events</a> |
+      <a href="contact.html">Contact</a>
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

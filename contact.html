@@ -1,18 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact — CSE Dept</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — CSE Dept</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header><div class="wrap"><div><h1><a href="index.html">Dept. of Computer Science &amp; Engineering</a></h1><small>Crestview College of Engineering &amp; Sciences</small></div><nav><a href="index.html">Home</a><a href="about.html">History</a><a href="vision.html">Vision</a><a href="faculty.html">Faculty</a><a href="courses.html">Courses</a><a href="facilities.html">Facilities</a><a href="labs.html">Labs</a><a href="events.html">Events</a><a href="contact.html" class="active">Contact</a></nav></div></header>
-<main class="wrap">
-<p><a href="index.html">&larr; Back to Home</a></p>
-<h2>Contact the Department</h2>
-<div class="grid-2">
-<div class="card"><h3>Office Details</h3><p><b>Office:</b> Room 202, Technology Block C<br>Crestview College, University Road, Pune – 411007</p><p><b>Hours:</b> Mon–Fri, 9:00 AM – 5:00 PM</p><p><b>Phone:</b> +91 20 2645 1200<br><b>Email:</b> cse.office@crestview.edu<br><b>HOD:</b> hod.cse@crestview.edu</p></div>
-<form class="card" id="contactForm" onsubmit="return validateForm();" novalidate><h3>Send a Message</h3>
-<label for="name">Full Name *</label><input id="name" type="text" placeholder="Your name">
-<label for="email">Email *</label><input id="email" type="email" placeholder="student@crestview.edu">
-<label for="phone">Phone (Optional, 10 digits)</label><input id="phone" type="tel" placeholder="9876543210">
-<label for="role">Role *</label><select id="role"><option value="">-- Select --</option><option>Student</option><option>Parent / Visitor</option><option>Alumni</option><option>Recruiter</option></select>
-<label for="message">Message *</label><textarea id="message" rows="3" placeholder="Write at least 15 characters..."></textarea>
-<button type="submit">Submit Message</button><div id="msg"></div></form></div></main>
-<footer><p><strong>Dept. of Computer Science &amp; Engineering</strong> — Crestview College of Engineering &amp; Sciences | Block C, Room 202 | +91 20 2645 1200 | cse.office@crestview.edu</p><p><a href="index.html">Home</a> | <a href="about.html">History</a> | <a href="vision.html">Vision</a> | <a href="faculty.html">Faculty</a> | <a href="courses.html">Courses</a> | <a href="facilities.html">Facilities</a> | <a href="labs.html">Labs</a> | <a href="events.html">Events</a> | <a href="contact.html">Contact</a></p></footer><script src="script.js"></script></body></html>
+  <header>
+    <div class="wrap">
+      <div>
+        <h1><a href="index.html">Dept. of Computer Science &amp; Engineering</a></h1>
+        <small>College of Engineering &amp; Sciences</small>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">History</a>
+        <a href="vision.html">Vision</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="courses.html">Courses</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="labs.html">Labs</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p><a href="index.html">&larr; Back to Home</a></p>
+    <h2>Contact the Department</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Office Details</h3>
+        <p>
+          <b>Office:</b> Room 202, Technology Block C<br>
+          College, University Road, Pune – 411007
+        </p>
+        <p><b>Hours:</b> Mon–Fri, 9:00 AM – 5:00 PM</p>
+        <p>
+          <b>Phone:</b> +91 20 2645 1200<br>
+          <b>Email:</b> cse.office@crestview.edu<br>
+          <b>HOD:</b> hod.cse@crestview.edu
+        </p>
+      </div>
+      <form class="card" id="contactForm" onsubmit="return validateForm();" novalidate>
+        <h3>Send a Message</h3>
+        <label for="name">Full Name *</label>
+        <input id="name" type="text" placeholder="Your name">
+        <label for="email">Email *</label>
+        <input id="email" type="email" placeholder="student@crestview.edu">
+        <label for="phone">Phone (Optional, 10 digits)</label>
+        <input id="phone" type="tel" placeholder="9876543210">
+        <label for="role">Role *</label>
+        <select id="role">
+          <option value="">-- Select --</option>
+          <option>Student</option>
+          <option>Parent / Visitor</option>
+          <option>Alumni</option>
+          <option>Recruiter</option>
+        </select>
+        <label for="message">Message *</label>
+        <textarea id="message" rows="3" placeholder="Write at least 15 characters..."></textarea>
+        <button type="submit">Submit Message</button>
+        <div id="msg"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Dept. of Computer Science &amp; Engineering</strong> — College of Engineering &amp; Sciences | Block C, Room 202 | +91 20 2645 1200 | cse.office@crestview.edu</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="about.html">History</a> |
+      <a href="vision.html">Vision</a> |
+      <a href="faculty.html">Faculty</a> |
+      <a href="courses.html">Courses</a> |
+      <a href="facilities.html">Facilities</a> |
+      <a href="labs.html">Labs</a> |
+      <a href="events.html">Events</a> |
+      <a href="contact.html">Contact</a>
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
